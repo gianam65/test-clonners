@@ -38,12 +38,12 @@ export function Header() {
       className="fixed top-3 right-10 z-50 flex items-center gap-8"
     >
       <div className="flex flex-col text-white">
-        <span className="text-[16px] font-semibold leading-tight">Base on</span>
-        <span className="text-[16px] font-normal leading-tight">United Kingdom</span>
+        <span className="text-[16px] font-semibold leading-tight">Ships to</span>
+        <span className="text-[16px] font-normal leading-tight">Worldwide</span>
       </div>
 
       <div className="flex flex-col text-white">
-        <span className="text-[16px] font-semibold leading-tight">Currently</span>
+        <span className="text-[16px] font-semibold leading-tight">Local time</span>
         <span className="text-[16px] font-normal leading-tight">{time}</span>
       </div>
 

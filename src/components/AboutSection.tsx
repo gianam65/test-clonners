@@ -2,22 +2,22 @@ import { ScrollReveal } from "./ScrollReveal";
 
 const stats = [
   {
-    number: "98",
-    suffix: "%",
+    number: "50",
+    suffix: "M+",
     description:
-      "Projects that leave a lasting impression. We don't just design; we create experiences that stick",
+      "Devices shipped worldwide. From earbuds to laptops, NextGen powers everyday life across 120+ countries.",
   },
   {
-    number: "7",
-    suffix: "D",
+    number: "4.9",
+    suffix: "★",
     description:
-      "The time it takes to craft a bold, unforgettable brand identity. Fast, but never rushed — intentional, refined, impactful.",
+      "Average customer rating. We obsess over every detail so you get products that just work — beautifully.",
   },
   {
-    number: "100",
+    number: "200",
     suffix: "+",
     description:
-      "Brands transformed with stunning visuals and seamless digital experiences. Yours could be next!",
+      "Awards for innovation and design. Recognised by CES, iF Design, and Red Dot year after year.",
   },
 ];
 
@@ -28,7 +28,7 @@ export function AboutSection() {
       <div className="relative z-2 bg-white px-5 py-20 md:px-10">
         {/* About us label */}
         <ScrollReveal>
-          <p className="mb-6 text-base font-semibold text-black">About us</p>
+          <p className="mb-6 text-base font-semibold text-black">About NextGen</p>
         </ScrollReveal>
 
         {/* Main heading */}
@@ -37,8 +37,8 @@ export function AboutSection() {
             className="mb-15 max-w-[1000px] font-medium leading-[1.1] text-black"
             style={{ fontSize: "clamp(36px, 4.5vw, 64px)" }}
           >
-            We believe in pushing boundaries, breaking the ordinary, and turning
-            ideas into stunning digital masterpieces.
+            We believe technology should empower everyone — seamless, intuitive,
+            and breathtakingly beautiful.
           </h2>
         </ScrollReveal>
 
@@ -67,9 +67,9 @@ export function AboutSection() {
           className="max-w-[1100px] font-medium leading-[1.15] text-white"
           style={{ fontSize: "clamp(32px, 4.5vw, 64px)" }}
         >
-          We turn ideas into bold digital experiences—where every detail sparks
-          emotion, every design tells a story, and every interaction leaves a
-          lasting impression. This is creativity without limits.
+          From concept to palm — we engineer products that blur the line
+          between art and technology, where every material is chosen with
+          purpose and every feature exists to delight.
         </p>
       </div>
     </section>

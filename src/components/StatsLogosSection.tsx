@@ -2,18 +2,18 @@ import Image from "next/image";
 import { ScrollReveal } from "./ScrollReveal";
 
 const logos = [
-  { src: "/images/logos/logo-01.svg", alt: "Client logo 1", width: 60, height: 32 },
-  { src: "/images/logos/logo-02.svg", alt: "Client logo 2", width: 60, height: 32 },
-  { src: "/images/logos/logo-03.svg", alt: "Client logo 3", width: 60, height: 32 },
-  { src: "/images/logos/logo-04.svg", alt: "Client logo 4", width: 60, height: 32 },
-  { src: "/images/logos/logo-05.svg", alt: "Client logo 5", width: 60, height: 32 },
-  { src: "/images/logos/logo-06.svg", alt: "Client logo 6", width: 60, height: 32 },
-  { src: "/images/logos/logo-07.svg", alt: "Client logo 7", width: 60, height: 32 },
-  { src: "/images/logos/logo-08.svg", alt: "Client logo 8", width: 60, height: 32 },
-  { src: "/images/logos/logo-09.svg", alt: "Client logo 9", width: 60, height: 32 },
-  { src: "/images/logos/logo-10.svg", alt: "Client logo 10", width: 60, height: 32 },
-  { src: "/images/logos/logo-11.svg", alt: "Client logo 11", width: 60, height: 32 },
-  { src: "/images/logos/logo-12.png", alt: "Client logo 12", width: 60, height: 32 },
+  { src: "/images/logos/logo-01.svg", alt: "Partner logo 1", width: 60, height: 32 },
+  { src: "/images/logos/logo-02.svg", alt: "Partner logo 2", width: 60, height: 32 },
+  { src: "/images/logos/logo-03.svg", alt: "Partner logo 3", width: 60, height: 32 },
+  { src: "/images/logos/logo-04.svg", alt: "Partner logo 4", width: 60, height: 32 },
+  { src: "/images/logos/logo-05.svg", alt: "Partner logo 5", width: 60, height: 32 },
+  { src: "/images/logos/logo-06.svg", alt: "Partner logo 6", width: 60, height: 32 },
+  { src: "/images/logos/logo-07.svg", alt: "Partner logo 7", width: 60, height: 32 },
+  { src: "/images/logos/logo-08.svg", alt: "Partner logo 8", width: 60, height: 32 },
+  { src: "/images/logos/logo-09.svg", alt: "Partner logo 9", width: 60, height: 32 },
+  { src: "/images/logos/logo-10.svg", alt: "Partner logo 10", width: 60, height: 32 },
+  { src: "/images/logos/logo-11.svg", alt: "Partner logo 11", width: 60, height: 32 },
+  { src: "/images/logos/logo-12.png", alt: "Partner logo 12", width: 60, height: 32 },
 ];
 
 export function StatsLogosSection() {
@@ -28,7 +28,7 @@ export function StatsLogosSection() {
           className="font-medium text-black"
           style={{ fontSize: "clamp(36px, 4.5vw, 64px)", lineHeight: 1.1 }}
         >
-          We&apos;ve helped over 100+ companies including
+          Trusted by 50M+ users and leading brands worldwide
         </h2>
       </ScrollReveal>
 
@@ -43,7 +43,7 @@ export function StatsLogosSection() {
               lineHeight: 1,
             }}
           >
-            100
+            50M
           </span>
         </div>
       </ScrollReveal>
@@ -54,9 +54,8 @@ export function StatsLogosSection() {
           className="text-black"
           style={{ fontSize: 16, maxWidth: 500, lineHeight: 1.6 }}
         >
-          We&apos;ve partnered with 100+ brands, crafting bold designs and digital
-          experiences that captivate, inspire, and leave a lasting impact. Your
-          brand could be next!
+          From solo creators to Fortune 500 teams, NextGen devices power the
+          workflows, workouts, and downtime of millions. Join the movement.
         </p>
       </ScrollReveal>
 

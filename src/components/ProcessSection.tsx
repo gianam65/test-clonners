@@ -11,23 +11,23 @@ interface ProcessStep {
 const steps: ProcessStep[] = [
   {
     number: "01",
-    title: "Meet us online",
+    title: "Browse & Discover",
     description:
-      "Let\u2019s connect! Share your vision, ideas, and goals with us, and we\u2019ll explore how we can bring them to life.",
+      "Explore our curated collections, compare specs side-by-side, and find the perfect device for your lifestyle.",
     image: "/images/process-01.png",
   },
   {
     number: "02",
-    title: "Free estimation",
+    title: "Customize & Order",
     description:
-      "We\u2019ll outline the scope, timeline, and investment needed to turn your ideas into stunning digital experiences",
+      "Choose your color, storage, and accessories. Checkout is fast, secure, and supports all major payment methods.",
     image: "/images/process-02.png",
   },
   {
     number: "03",
-    title: "Work together",
+    title: "Unbox & Enjoy",
     description:
-      "Once we\u2019re aligned, we dive in\u2014crafting, refining, and building something extraordinary, together",
+      "Free express shipping, premium unboxing experience, and a 2-year warranty on every product — because you deserve peace of mind.",
   },
 ];
 
@@ -41,7 +41,7 @@ export function ProcessSection() {
             className="font-semibold text-black"
             style={{ fontSize: 16, marginBottom: 24 }}
           >
-            Our process
+            How it works
           </p>
         </ScrollReveal>
 
@@ -56,8 +56,8 @@ export function ProcessSection() {
               marginBottom: 64,
             }}
           >
-            Great design isn&apos;t just made&mdash; it&apos;s built step by step.
-            Your journey to digital success starts here
+            Getting your hands on next-gen tech is easier than you think.
+            Three steps to your new favorite device
           </h2>
         </ScrollReveal>
 

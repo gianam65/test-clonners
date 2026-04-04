@@ -1,41 +1,41 @@
 import { ScrollReveal } from "./ScrollReveal";
 
-interface ServiceItem {
+interface CategoryItem {
   number: string;
   title: string;
   description: string;
 }
 
-const services: ServiceItem[] = [
+const categories: CategoryItem[] = [
   {
     number: "001",
-    title: "Website Design",
+    title: "Wireless Audio",
     description:
-      "We craft visually stunning, user-friendly websites that captivate and engage, ensuring every click feels seamless and intuitive.",
+      "Immersive sound with active noise cancellation, spatial audio, and up to 60 hours of battery life — engineered for audiophiles and everyday listeners alike.",
   },
   {
     number: "002",
-    title: "Framer Development",
+    title: "Smart Watches",
     description:
-      "Bringing designs to life with smooth animations, high-performance interactions, and a pixel-perfect experience",
+      "Health monitoring, fitness tracking, and seamless notifications on your wrist. Titanium build, always-on display, 7-day battery.",
   },
   {
     number: "003",
-    title: "Digital Product Design",
+    title: "Laptops & Tablets",
     description:
-      "From apps to dashboards, we design digital experiences that are not just beautiful but also functional, intuitive, and user-focused.",
+      "Ultra-thin, powerhouse machines with stunning Retina-class displays, all-day battery, and performance that keeps up with your ambition.",
   },
   {
     number: "004",
-    title: "Branding & Strategy",
+    title: "Gaming Gear",
     description:
-      "We build brands that resonate—crafting identities, strategies, and visual languages that make your business unforgettable.",
+      "Pro-grade peripherals with sub-1ms latency, mechanical switches, and RGB ecosystems that put you in control of every frame.",
   },
   {
     number: "005",
-    title: "Motion & Graphics",
+    title: "Smart Home",
     description:
-      "Dynamic animations and stunning visuals that bring your brand to life, creating experiences that move, engage, and inspire.",
+      "Connected speakers, intelligent lighting, and home hubs that learn your routines — making everyday living effortless and elegant.",
   },
 ];
 
@@ -46,8 +46,8 @@ export function ServicesSection() {
       style={{ backgroundColor: "#1C1C1C" }}
     >
       <div className="mx-auto max-w-7xl">
-        {services.map((service, index) => (
-          <ScrollReveal key={service.number} delay={0.05 * index}>
+        {categories.map((category, index) => (
+          <ScrollReveal key={category.number} delay={0.05 * index}>
             <div
               className={`flex items-start gap-8 py-8 max-md:flex-col max-md:gap-4 ${
                 index > 0
@@ -57,7 +57,7 @@ export function ServicesSection() {
             >
               {/* Number */}
               <span className="w-20 shrink-0 text-base font-normal text-white">
-                {service.number}
+                {category.number}
               </span>
 
               {/* Title */}
@@ -65,12 +65,12 @@ export function ServicesSection() {
                 className="flex-1 font-medium text-white"
                 style={{ fontSize: "clamp(32px, 3.5vw, 48px)" }}
               >
-                {service.title}
+                {category.title}
               </h3>
 
               {/* Description */}
               <p className="max-w-[400px] text-lg font-normal leading-relaxed text-[#A1A1A8] max-md:max-w-none">
-                {service.description}
+                {category.description}
               </p>
             </div>
           </ScrollReveal>

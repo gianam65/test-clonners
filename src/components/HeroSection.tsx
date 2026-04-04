@@ -1,12 +1,12 @@
 import Image from "next/image";
 
 const TICKER_ITEMS = [
-  "Helping with",
-  "Website Design",
-  "Framer Development",
-  "Product Design",
-  "Branding and Strategy",
-  "Motion and Graphics",
+  "Explore",
+  "Wireless Audio",
+  "Smart Watches",
+  "Gaming Gear",
+  "Laptops & Tablets",
+  "Home Automation",
 ];
 
 export function HeroSection() {
@@ -28,30 +28,30 @@ export function HeroSection() {
         <div className="flex flex-col gap-0 pt-16 md:pt-24">
           <h1
             className="font-semibold uppercase leading-[0.9] tracking-[-0.03em]"
-            style={{ fontSize: "clamp(80px, 12vw, 175px)", color: "#E33817" }}
+            style={{ fontSize: "clamp(80px, 12vw, 175px)", color: "#00BFFF" }}
           >
-            NESTIVE
+            NEXTGEN
           </h1>
           <h1
             className="font-semibold uppercase leading-[0.9] tracking-[-0.03em] ml-[5vw] md:ml-[10vw]"
-            style={{ fontSize: "clamp(80px, 12vw, 175px)", color: "#E33817" }}
+            style={{ fontSize: "clamp(80px, 12vw, 175px)", color: "#00BFFF" }}
           >
-            STUDIO.@20
+            TECH.2026
           </h1>
         </div>
 
         {/* Bottom area */}
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between mb-16">
-          {/* Bottom-left: show reel + handle */}
+          {/* Bottom-left: shop now + handle */}
           <div className="flex flex-col gap-4">
             <div className="flex items-center gap-3">
               <span className="text-white text-base">&#9654;</span>
               <span className="text-white text-base font-medium">
-                Show reel
+                Watch keynote
               </span>
             </div>
             <span className="text-white text-base font-semibold">
-              @nestive.studio
+              @nextgen.tech
             </span>
           </div>
 
@@ -60,9 +60,9 @@ export function HeroSection() {
             className="text-white font-medium leading-[1.2] max-w-[500px] md:text-right"
             style={{ fontSize: "clamp(18px, 2.5vw, 24px)" }}
           >
-            At Nestive, we craft bold visuals and unforgettable experiences.
-            Design that stands out, creativity that flows&mdash; let&apos;s
-            bring your brand to life!
+            Premium tech engineered for the next generation. Innovation that
+            inspires, design that captivates&mdash; experience the future
+            today.
           </p>
         </div>
       </div>

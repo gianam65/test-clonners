@@ -11,9 +11,9 @@ const hostGrotesk = Host_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Nestive Studio",
+  title: "NextGen — Premium Tech for the Future",
   description:
-    "At Nestive, we craft bold visuals and unforgettable experiences. Design that stands out, creativity that flows.",
+    "Discover cutting-edge gadgets, premium audio, and smart devices engineered for the next generation. NextGen — where innovation meets design.",
 };
 
 export default function RootLayout({

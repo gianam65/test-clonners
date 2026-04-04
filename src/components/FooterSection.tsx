@@ -3,11 +3,28 @@ import Link from "next/link";
 
 const navColumns = [
   {
-    title: "Pages",
+    title: "Shop",
+    links: [
+      { label: "Audio", href: "/audio" },
+      { label: "Watches", href: "/watches" },
+      { label: "Laptops", href: "/laptops" },
+      { label: "Gaming", href: "/gaming" },
+    ],
+  },
+  {
+    title: "Company",
     links: [
       { label: "About", href: "/about" },
-      { label: "Services", href: "/services" },
-      { label: "Works", href: "/works" },
+      { label: "Careers", href: "/careers" },
+      { label: "Press", href: "/press" },
+    ],
+  },
+  {
+    title: "Support",
+    links: [
+      { label: "Help Center", href: "/help" },
+      { label: "Warranty", href: "/warranty" },
+      { label: "Returns", href: "/returns" },
     ],
   },
   {
@@ -15,15 +32,7 @@ const navColumns = [
     links: [
       { label: "Twitter/X", href: "https://twitter.com" },
       { label: "Instagram", href: "https://instagram.com" },
-      { label: "LinkedIn", href: "https://linkedin.com" },
-      { label: "Behance", href: "https://behance.net" },
-    ],
-  },
-  {
-    title: "Legal",
-    links: [
-      { label: "Terms", href: "/terms" },
-      { label: "Privacy", href: "/privacy" },
+      { label: "YouTube", href: "https://youtube.com" },
     ],
   },
 ];
@@ -42,28 +51,28 @@ export function FooterSection() {
               marginBottom: 40,
             }}
           >
-            Have a project in mind?
+            Ready to upgrade?
             <br />
-            Let&apos;s talk.
+            Let&apos;s go.
           </h2>
 
           <Link
-            href="/contact"
-            className="inline-block rounded-full bg-white font-semibold text-black transition-colors duration-300 hover:bg-[#E33817] hover:text-white"
+            href="/shop"
+            className="inline-block rounded-full bg-white font-semibold text-black transition-colors duration-300 hover:bg-[#00BFFF] hover:text-white"
             style={{ padding: "12px 32px", fontSize: 16 }}
           >
-            Book a call
+            Shop Now
           </Link>
         </div>
 
-        {/* Team description */}
+        {/* Brand description */}
         <p
           className="mb-16"
           style={{ fontSize: 16, color: "#A1A1A8", maxWidth: 500, lineHeight: 1.6 }}
         >
-          We&apos;re a team of passionate designers and developers dedicated to
-          crafting exceptional digital experiences that drive results and inspire
-          audiences worldwide.
+          NextGen designs and engineers premium consumer electronics — from
+          wireless audio to smart devices — for people who refuse to
+          compromise on quality or style.
         </p>
 
         {/* Navigation grid */}
@@ -101,14 +110,14 @@ export function FooterSection() {
           <Link href="/">
             <Image
               src="/images/nestive-logo.svg"
-              alt="Nestive Studio"
+              alt="NextGen"
               width={120}
               height={32}
               style={{ width: "auto", height: 32 }}
             />
           </Link>
           <p style={{ fontSize: 14, color: "#A1A1A8" }}>
-            &copy; 2024 Nestive Studio. All rights reserved.
+            &copy; 2026 NextGen. All rights reserved.
           </p>
         </div>
       </div>
